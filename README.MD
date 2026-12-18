@@ -9,11 +9,12 @@
 </p>
 
 <p align="center">
-  <a href="https://gitlab.com/porkysm.0">GitLab</a> ·
-  <a href="https://github.com/l3ntil">GitHub</a> ·
-  <a href="https://gitlab.com/l3ntil">l3ntil</a> ·
-  <a href="https://gitlab.com/dogstuff">dogstuff</a> ·
-  <a href="https://www.youtube.com/@lentil.0">YouTube</a>
+  <a href="https://www.youtube.com/@lentil.0">YouTube</a> |
+  <a href="https://gitlab.com/porkysm.0">GitLab</a> |
+  <a href="https://github.com/l3ntil">GitHub</a> |
+  <a href="https://gitlab.com/l3ntil">l3ntil</a> |
+  <a href="https://gitlab.com/dogstuff">dogstuff</a>
+
 </p>
 
 ## 102 Dalmatians: Puppies to the Rescue
