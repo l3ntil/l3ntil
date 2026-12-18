@@ -34,3 +34,7 @@
 | [Redundant File Optimizer](https://gitlab.com/l3ntil/redundant-file-optimizer) | Tool for significantly saving disk space by deduplicating files; specifically catered to BEMANI players. |
 | [Custom VisionRGB Linux Patches](https://gitlab.com/l3ntil/visioninstall-linux-modified) | Custom patches for the Datapath VisionRGB Linux drivers to improve Kernel compatibility, patch a bunch of bugs, and implement additional behaviors. |
 | [torrent-diff](https://gitlab.com/l3ntil/torrent-diff) | A tool to compare torrents with local downloads and optionally delete stray files. |
+
+<p align="center">
+  I also have a bunch of projects that suck but I may release someday <3
+</p>
