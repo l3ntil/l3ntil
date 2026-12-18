@@ -5,7 +5,7 @@
 <h1 align="center">Lentil / Porky</h1>
 
 <p align="center">
-  I like foxes and reverse engineering! 🦊
+  I love foxes and reverse engineering! 🦊
 </p>
 
 <p align="center">
