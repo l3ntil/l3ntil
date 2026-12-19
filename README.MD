@@ -9,13 +9,20 @@
 </p>
 
 <p align="center">
+  <a href="https://lentil.cloud/">lentil.cloud</a> |
   <a href="https://www.youtube.com/@lentil.0">YouTube</a> |
   <a href="https://gitlab.com/porkysm.0">GitLab</a> |
   <a href="https://github.com/l3ntil">GitHub</a> |
   <a href="https://gitlab.com/l3ntil">l3ntil</a> |
   <a href="https://gitlab.com/dogstuff">dogstuff</a>
-
 </p>
+
+## Cool Things I Host
+
+| Name | Description |
+| --- | --- |
+| [FoxHole](https://share.lentil.cloud) | Quick and easy peer-to-peer file sharing between browsers. |
+| [Doggies in the Browser](https://doggies.lentil.cloud) | A complete port of 102 Dalmatians: Puppies to the Rescue to the browser made from the decomp. |
 
 ## 102 Dalmatians: Puppies to the Rescue
 
