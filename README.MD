@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://lentil.cloud/">lentil.cloud</a> |
+  <a href="https://lentil.cloud/">Website</a> |
   <a href="https://www.youtube.com/@lentil.0">YouTube</a> |
   <a href="https://gitlab.com/porkysm.0">GitLab</a> |
   <a href="https://github.com/l3ntil">GitHub</a> |
